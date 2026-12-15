@@ -1,0 +1,225 @@
+@import url("https://fonts.google.com/specimen/Inter");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Primary */
+  --soft-orange: hsl(35, 77%, 62%);
+  --soft-red: hsl(5, 85%, 63%);
+  /* --soft1-red: */
+
+  /* Neutral */
+  --off-white: hsl(36, 100%, 99%);
+  --grayish-blue: hsl(233, 8%, 79%);
+  --dark-grayish-blue: hsl(236, 13%, 42%);
+  --very-dark-blue: hsl(240, 100%, 5%);
+
+  /* For menu  */
+  --menu-bg: hsl(240, 13%, 24%);
+
+  /* Typography */
+  --spacing: 0.1rem;
+  --spacing01: 0.5rem;
+  --spacing02: 1rem;
+  --spacing023: 1.3rem;
+  --spacing03: 1.5rem;
+  --spacing04: 2rem;
+  --spacing45: 2.5rem;
+  --spacing05: 3rem;
+}
+body {
+  background-color: var(--off-white);
+  font-family: "Inter";
+}
+main {
+  width: min(25rem, 90%);
+  margin: 1rem auto;
+  padding: min(var(--spacing02), 1%);
+}
+.header {
+  padding: var(--spacing02);
+  .nav-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  ul {
+    display: none;
+    list-style: none;
+  }
+}
+.nav-headding {
+  font-size: var(--spacing05);
+  color: var(--very-dark-blue);
+  font-weight: 800;
+  font-style: inherit;
+}
+.nav-headding + img {
+  cursor: pointer;
+  width: var(--spacing45);
+  height: 1rem;
+}
+.main-img {
+  width: 100%;
+}
+.heading {
+  font-size: 3rem;
+  font-weight: 800;
+}
+.Description {
+  padding: var(--spacing01);
+  color: var(--dark-grayish-blue);
+  font-size: var(--spacing02);
+  font-weight: lighter;
+  line-height: var(--spacing03);
+}
+.toogle {
+  display: none;
+}
+.readmore {
+  color: inherit;
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+.Read {
+  margin-block-start: var(--spacing02);
+  padding: var(--spacing02) var(--spacing04);
+  background-color: var(--soft-red);
+  font-size: var(--spacing02);
+  font-weight: bolder;
+  letter-spacing: var(--spacing);
+  outline: none;
+  border: none;
+}
+article {
+  margin-block-start: var(--spacing05);
+  background-color: var(--very-dark-blue);
+  padding: var(--spacing03) var(--spacing02);
+  .article-heading {
+    color: var(--soft-orange);
+    font-size: 2rem;
+    font-weight: bolder;
+  }
+}
+.new-hadding {
+  font-size: var(--spacing023);
+  font-weight: bold;
+  color: var(--off-white);
+}
+.aread {
+  background-color: inherit;
+  color: var(--soft-red);
+}
+.new-des {
+  line-height: var(--spacing03);
+  margin-block-start: var(--spacing02);
+  color: var(--grayish-blue);
+}
+article > div {
+  margin-block-start: var(--spacing03);
+}
+.show {
+  margin-block-start: var(--spacing05);
+}
+.deal {
+  display: flex;
+  margin-block-start: var(--spacing03);
+}
+.showimg {
+  width: min(7rem, 20vw);
+}
+.number {
+  color: var(--soft-red);
+  font-size: var(--spacing04);
+  font-weight: bold;
+}
+.deal > div + div {
+  margin-left: var(--spacing02);
+}
+.top-headding {
+  padding: var(--spacing02) 0;
+  font-size: var(--spacing023);
+  font-weight: bolder;
+}
+.top-des {
+  font-weight: lighter;
+  line-height: var(--spacing03);
+  color: var(--dark-grayish-blue);
+}
+ul {
+  color: var(--menu-bg);
+  position: absolute;
+  background-color: var(--off-white);
+  width: 40%;
+  right: 0;
+  top: calc(3 * var(--spacing04));
+  height: 100%;
+}
+li > a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: bolder;
+  font-size: var(--spacing023);
+}
+
+li {
+  padding-left: 1rem;
+  margin-block-start: 2rem;
+}
+@media (min-width: 48rem) {
+  main {
+    width: min(69.375rem, 90vw);
+    padding: 0;
+  }
+  ul {
+    position: static;
+    width: auto;
+    display: block !important;
+  }
+  li {
+    display: inline;
+  }
+  .content {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-areas:
+      "hero hero news"
+      "title summary news"
+      "stories stories stories";
+    gap: var(--spacing03);
+  }
+
+  .main-img {
+    content: url(assets/images/image-web-3-desktop.jpg);
+    grid-area: hero;
+  }
+
+  .Two {
+    grid-area: title;
+  }
+
+  .Three {
+    grid-area: summary;
+  }
+
+  .four {
+    grid-area: news;
+    margin-block-start: 0;
+  }
+
+  .show {
+    display: grid;
+    grid-area: stories;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--spacing03);
+    margin-block-start: 0;
+  }
+
+  .deal {
+    margin-block-start: 0;
+  }
+}
