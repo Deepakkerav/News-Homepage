@@ -18,7 +18,7 @@
   --very-dark-blue: hsl(240, 100%, 5%);
 
   /* For menu  */
-  --menu-bg: hsl(240, 13%, 24%);
+  --menu-bg: hsl(240, 8%, 28%);
 
   /* Typography */
   --spacing: 0.1rem;
@@ -179,6 +179,9 @@ li {
     position: static;
     width: auto;
     display: block !important;
+  }
+  #navMenuImg {
+     display:none;
   }
   li {
     display: inline;
